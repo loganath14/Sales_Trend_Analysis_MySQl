@@ -1,0 +1,100 @@
+TransactionID,Date,Year,Month,Quarter,DayOfWeek,Product,ProductCategory,Factory,Region,State,Country,Customer,CustomerName,CustomerSegment,Quantity,UnitPrice,ProductionCost,TotalProductionCost,Discount,ShippingCost,Revenue,Profit,UnitProfit,ReturnFlag,DefectRate,ProductionTime,Shift,SalesChannel
+1,2023-04-13,2023,7,Q2,Thursday,Chocolate Bar,Bars,Factory C,West,California,USA,Customer_336,Logan Brown,Small Business,10,9.68,9.74,97.4,4.61,1.04,96.8,-6.25,-0.625,0,0.038,4,Morning,Distributor
+2,2023-12-15,2023,6,Q4,Friday,Truffle,Specialties,Factory B,East,New York,USA,Customer_483,Noah Davis,Consumer,7,10.16,8.97,62.79,2.84,1.89,71.12,3.6,0.5142857143,0,0.074,7,Night,Retail
+3,2023-09-28,2023,8,Q3,Thursday,Milk Chocolate,Bars,Factory B,West,California,USA,Customer_428,Ulysses Miller,Consumer,31,19.36,1.23,38.13,4.52,0.85,600.16,556.66,17.95677419,0,0.022,6,Morning,Retail
+4,2023-04-17,2023,9,Q2,Monday,Chocolate Bar,Bars,Factory C,North,Illinois,USA,Customer_357,Steve Miller,Consumer,35,6.59,9.27,324.45,4.45,2.73,230.65,-100.98,-2.885142857,0,0.007,5,Morning,Distributor
+5,2023-03-13,2023,6,Q1,Monday,Dark Chocolate,Bars,Factory C,North,Illinois,USA,Customer_350,Kevin Davis,Corporate,24,12.43,8.08,193.92,3.84,1.48,298.32,99.08,4.128333333,1,0.032,5,Morning,Retail
+6,2023-07-08,2023,2,Q3,Saturday,White Chocolate,Bars,Factory C,East,New York,USA,Customer_162,Sophia Davis,Corporate,4,7.2,2.13,8.52,0.07,0.79,28.8,19.42,4.855,0,0.075,3,Night,Distributor
+7,2023-01-21,2023,8,Q1,Saturday,Chocolate Bar,Bars,Factory A,East,New York,USA,Customer_168,Xavier Williams,Consumer,26,16.52,2.72,70.72,0.75,1.85,429.52,356.2,13.7,0,0.01,8,Evening,Retail
+8,2023-04-13,2023,7,Q2,Thursday,Truffle,Specialties,Factory A,West,California,USA,Customer_60,Victoria Jones,Corporate,19,2.09,6.15,116.85,1.6,2.19,39.71,-80.93,-4.259473684,0,0.083,6,Morning,Online
+9,2023-05-02,2023,9,Q2,Tuesday,Chocolate Bar,Bars,Factory A,West,California,USA,Customer_148,Bob Davis,Consumer,26,18.33,4.82,125.32,4.56,0.97,476.58,345.73,13.29730769,0,0.037,4,Night,Distributor
+10,2023-08-03,2023,10,Q3,Thursday,Chocolate Bar,Bars,Factory B,East,New York,USA,Customer_360,Harper Garcia,Small Business,5,15.96,4.3,21.5,1.82,0.67,79.8,55.81,11.162,1,0.06,9,Night,Online
+11,2023-11-27,2023,11,Q4,Monday,Milk Chocolate,Bars,Factory C,North,Illinois,USA,Customer_6,Bob Jones,Consumer,37,7.67,4.78,176.86,1.04,1.54,283.79,104.35,2.82027027,1,0.005,7,Evening,Retail
+12,2023-03-29,2023,5,Q1,Wednesday,Milk Chocolate,Bars,Factory C,South,Texas,USA,Customer_166,Lucas Martinez,Small Business,27,15.84,1.61,43.47,0.12,0.86,427.68,383.23,14.1937037,0,0.087,1,Evening,Online
+13,2023-04-10,2023,11,Q2,Monday,Chocolate Bar,Bars,Factory C,West,California,USA,Customer_362,Victoria Rodriguez,Corporate,34,17.01,5.35,181.9,0.64,0.63,578.34,395.17,11.62264706,0,0.063,4,Morning,Distributor
+14,2023-12-26,2023,12,Q4,Tuesday,Dark Chocolate,Bars,Factory A,East,New York,USA,Customer_419,Daniel Martinez,Consumer,22,12.78,8.86,194.92,3.68,2.82,281.16,79.74,3.624545455,1,0.029,4,Morning,Online
+15,2023-06-01,2023,6,Q2,Thursday,Chocolate Bar,Bars,Factory C,East,New York,USA,Customer_125,Emma Williams,Corporate,2,12.78,8.25,16.5,3.12,0.97,25.56,4.97,2.485,1,0.025,8,Morning,Distributor
+16,2023-05-11,2023,9,Q2,Thursday,Truffle,Specialties,Factory A,West,California,USA,Customer_334,Harper Miller,Small Business,2,7.91,4.28,8.56,0.82,2.74,15.82,3.7,1.85,1,0.016,8,Evening,Online
+17,2023-05-30,2023,9,Q2,Tuesday,White Chocolate,Bars,Factory A,South,Texas,USA,Customer_410,Charlie Jones,Small Business,2,19.08,7.57,15.14,1.18,1.52,38.16,20.32,10.16,0,0.022,7,Night,Distributor
+18,2023-11-05,2023,2,Q4,Sunday,Truffle,Specialties,Factory A,North,Illinois,USA,Customer_192,George Jones,Small Business,7,13.09,4.17,29.19,1.6,2.09,91.63,58.75,8.392857143,0,0.064,8,Morning,Distributor
+19,2023-09-15,2023,3,Q3,Friday,Chocolate Bar,Bars,Factory C,East,New York,USA,Customer_287,Ian Miller,Corporate,7,17.41,3.76,26.32,4.51,1.58,121.87,89.46,12.78,0,0.006,2,Morning,Online
+20,2023-12-10,2023,11,Q4,Sunday,Dark Chocolate,Bars,Factory C,West,California,USA,Customer_462,Rachel Brown,Corporate,40,17.31,4.47,178.8,1.57,0.9,692.4,511.13,12.77825,0,0.007,8,Morning,Retail
+21,2023-10-21,2023,11,Q4,Saturday,Truffle,Specialties,Factory C,West,California,USA,Customer_445,Yvonne Johnson,Corporate,28,5.17,8.55,239.4,0.37,1.5,144.76,-96.51,-3.446785714,1,0.074,8,Evening,Distributor
+22,2023-07-11,2023,1,Q3,Tuesday,Dark Chocolate,Bars,Factory B,West,California,USA,Customer_336,Logan Brown,Small Business,47,14.79,5,235,0.56,0.98,695.13,458.59,9.757234043,1,0.035,3,Night,Retail
+23,2023-10-04,2023,6,Q4,Wednesday,Milk Chocolate,Bars,Factory B,West,California,USA,Customer_439,Ian Martinez,Corporate,33,5.93,5.79,191.07,1.64,1.63,195.69,1.35,0.04090909091,0,0.089,9,Evening,Retail
+24,2023-06-10,2023,12,Q2,Saturday,White Chocolate,Bars,Factory C,South,Texas,USA,Customer_301,Bob Brown,Small Business,28,14.6,5.67,158.76,0.99,0.6,408.8,248.45,8.873214286,1,0.042,9,Morning,Retail
+25,2023-11-10,2023,3,Q4,Friday,Milk Chocolate,Bars,Factory B,East,New York,USA,Customer_462,Rachel Brown,Corporate,5,19.43,9.11,45.55,0.28,2.3,97.15,49.02,9.804,0,0.042,7,Morning,Distributor
+26,2023-01-22,2023,11,Q1,Sunday,White Chocolate,Bars,Factory B,North,Illinois,USA,Customer_345,Emma Miller,Small Business,25,10.71,5.05,126.25,0.4,1.46,267.75,139.64,5.5856,0,0.04,4,Night,Retail
+27,2023-09-10,2023,12,Q3,Sunday,Chocolate Bar,Bars,Factory B,East,New York,USA,Customer_31,Harper Davis,Consumer,10,13.22,2.85,28.5,1.59,2.17,132.2,99.94,9.994,0,0.089,5,Evening,Retail
+28,2023-08-24,2023,7,Q3,Thursday,Milk Chocolate,Bars,Factory C,East,New York,USA,Customer_472,Jack Williams,Consumer,30,18.48,2.71,81.3,0.01,2.97,554.4,470.12,15.67066667,0,0.016,7,Evening,Retail
+29,2023-12-11,2023,7,Q4,Monday,Dark Chocolate,Bars,Factory B,South,Texas,USA,Customer_83,Nina Smith,Corporate,31,14.41,9.45,292.95,1.09,2.07,446.71,150.6,4.858064516,1,0.056,6,Night,Retail
+30,2023-02-18,2023,9,Q1,Saturday,Milk Chocolate,Bars,Factory B,South,Texas,USA,Customer_193,Sophia Johnson,Small Business,48,12.38,5.97,286.56,2.92,0.66,594.24,304.1,6.335416667,1,0.024,8,Night,Retail
+31,2023-02-28,2023,1,Q1,Tuesday,Chocolate Bar,Bars,Factory C,East,New York,USA,Customer_186,Amelia Brown,Small Business,8,11.05,4.72,37.76,2.36,1.81,88.4,46.47,5.80875,1,0.036,7,Evening,Distributor
+32,2023-06-19,2023,7,Q2,Monday,Chocolate Bar,Bars,Factory C,South,Texas,USA,Customer_453,Bob Garcia,Small Business,14,9.79,4.44,62.16,0.56,2.28,137.06,72.06,5.147142857,1,0.041,5,Night,Retail
+33,2023-07-07,2023,10,Q3,Friday,Truffle,Specialties,Factory B,West,California,USA,Customer_196,Mia Brown,Consumer,35,5.84,1.71,59.85,4.73,2.62,204.4,137.2,3.92,0,0.019,9,Night,Online
+34,2023-09-28,2023,8,Q3,Thursday,Truffle,Specialties,Factory A,West,California,USA,Customer_316,Noah Johnson,Consumer,37,18.77,3.76,139.12,2.32,1.47,694.49,551.58,14.90756757,1,0.076,3,Morning,Retail
+35,2023-07-09,2023,5,Q3,Sunday,Truffle,Specialties,Factory A,South,Texas,USA,Customer_441,Zack Johnson,Small Business,2,10.46,2.31,4.62,4.83,2.59,20.92,8.88,4.44,1,0.036,9,Morning,Online
+36,2023-06-24,2023,12,Q2,Saturday,Chocolate Bar,Bars,Factory A,South,Texas,USA,Customer_116,Julia Brown,Small Business,18,7.72,6.66,119.88,4.61,2.12,138.96,12.35,0.6861111111,0,0.06,4,Evening,Online
+37,2023-02-20,2023,12,Q1,Monday,Milk Chocolate,Bars,Factory C,West,California,USA,Customer_461,Nina Davis,Small Business,28,4.59,4.14,115.92,3.48,2.06,128.52,7.06,0.2521428571,0,0.052,5,Morning,Online
+38,2023-12-30,2023,10,Q4,Saturday,Dark Chocolate,Bars,Factory A,North,Illinois,USA,Customer_446,Nina Miller,Consumer,20,6.78,5.3,106,4.2,1.42,135.6,23.98,1.199,1,0.054,5,Night,Online
+39,2023-02-24,2023,7,Q1,Friday,White Chocolate,Bars,Factory B,North,Illinois,USA,Customer_349,Amelia Jones,Small Business,3,6.4,7.76,23.28,4.47,1.31,19.2,-9.86,-3.286666667,0,0.076,3,Evening,Online
+40,2023-09-01,2023,11,Q3,Friday,White Chocolate,Bars,Factory B,North,Illinois,USA,Customer_397,Paula Johnson,Small Business,16,13.24,6.93,110.88,2.27,1.29,211.84,97.4,6.0875,0,0.053,3,Night,Online
+41,2023-11-16,2023,3,Q4,Thursday,Chocolate Bar,Bars,Factory B,West,California,USA,Customer_182,Jack Jones,Corporate,6,11.09,8.95,53.7,4.2,1.36,66.54,7.28,1.213333333,0,0.084,3,Night,Retail
+42,2023-05-11,2023,10,Q2,Thursday,White Chocolate,Bars,Factory C,South,Texas,USA,Customer_449,Xavier Martinez,Corporate,43,18.62,6.15,264.45,1.52,0.83,800.66,533.86,12.41534884,0,0.07,6,Evening,Online
+43,2023-11-03,2023,6,Q4,Friday,Milk Chocolate,Bars,Factory B,South,Texas,USA,Customer_301,Bob Brown,Small Business,45,4.88,8.5,382.5,4.17,2.91,219.6,-169.98,-3.777333333,0,0.006,3,Morning,Distributor
+44,2023-05-15,2023,8,Q2,Monday,Chocolate Bar,Bars,Factory B,South,Texas,USA,Customer_340,Yvonne Rodriguez,Consumer,12,16.52,8.66,103.92,2.49,1.91,198.24,89.92,7.493333333,1,0.037,8,Evening,Online
+45,2023-01-21,2023,9,Q1,Saturday,Chocolate Bar,Bars,Factory B,North,Illinois,USA,Customer_415,Noah Smith,Small Business,18,16.01,4.36,78.48,4.09,1.62,288.18,203.99,11.33277778,0,0.045,7,Night,Online
+46,2023-11-25,2023,3,Q4,Saturday,Truffle,Specialties,Factory B,South,Texas,USA,Customer_447,Yvonne Miller,Small Business,33,19.12,2.11,69.63,4.43,2.2,630.96,554.7,16.80909091,1,0.089,2,Morning,Retail
+47,2023-06-16,2023,9,Q2,Friday,Chocolate Bar,Bars,Factory B,South,Texas,USA,Customer_138,Ian Davis,Corporate,23,16.33,2.37,54.51,2.65,1.97,375.59,316.46,13.75913043,0,0.038,3,Evening,Distributor
+48,2023-10-01,2023,10,Q4,Sunday,Chocolate Bar,Bars,Factory C,North,Illinois,USA,Customer_472,Jack Williams,Consumer,17,7.87,5.15,87.55,0.39,1.07,133.79,44.78,2.634117647,1,0.095,3,Night,Online
+49,2023-03-30,2023,9,Q1,Thursday,Truffle,Specialties,Factory B,North,Illinois,USA,Customer_58,Alice Davis,Consumer,45,11.23,7.36,331.2,4.61,2.82,505.35,166.72,3.704888889,0,0.09,7,Morning,Distributor
+50,2023-11-12,2023,11,Q4,Sunday,Milk Chocolate,Bars,Factory B,East,New York,USA,Customer_248,Xavier Williams,Corporate,20,8.8,1.06,21.2,4.75,0.77,176,149.28,7.464,0,0.003,2,Evening,Distributor
+51,2023-01-14,2023,4,Q1,Saturday,Milk Chocolate,Bars,Factory A,East,New York,USA,Customer_51,Quinn Davis,Corporate,12,10.03,1.08,12.96,2.98,2.88,120.36,101.54,8.461666667,0,0.085,5,Evening,Online
+52,2023-08-30,2023,7,Q3,Wednesday,Dark Chocolate,Bars,Factory A,East,New York,USA,Customer_136,Mason Williams,Corporate,19,15.5,8.84,167.96,1.06,0.96,294.5,124.52,6.553684211,1,0.017,6,Morning,Distributor
+53,2023-09-22,2023,5,Q3,Friday,Chocolate Bar,Bars,Factory B,East,New York,USA,Customer_133,Lucas Jones,Corporate,33,3.22,3.96,130.68,2.67,2.36,106.26,-29.45,-0.8924242424,1,0.072,7,Night,Retail
+54,2023-12-12,2023,5,Q4,Tuesday,Milk Chocolate,Bars,Factory B,South,Texas,USA,Customer_95,Mia Miller,Small Business,13,10.66,2.82,36.66,1.55,1.71,138.58,98.66,7.589230769,0,0.036,5,Morning,Retail
+55,2023-02-22,2023,3,Q1,Wednesday,Chocolate Bar,Bars,Factory B,North,Illinois,USA,Customer_156,Jacob Miller,Small Business,17,3.02,6.46,109.82,1.98,2.4,51.34,-62.86,-3.697647059,1,0.014,9,Morning,Retail
+56,2023-12-06,2023,7,Q4,Wednesday,Dark Chocolate,Bars,Factory A,North,Illinois,USA,Customer_115,Ian Davis,Corporate,34,15.55,1.77,60.18,1.61,2.68,528.7,464.23,13.65382353,0,0.014,4,Night,Online
+57,2023-04-02,2023,5,Q2,Sunday,Chocolate Bar,Bars,Factory B,West,California,USA,Customer_138,Ian Davis,Corporate,38,15.89,5.23,198.74,0.49,2.43,603.82,402.16,10.58315789,0,0.065,3,Morning,Retail
+58,2023-09-21,2023,4,Q3,Thursday,Chocolate Bar,Bars,Factory C,East,New York,USA,Customer_30,Laura Johnson,Consumer,42,18.01,7.73,324.66,4.95,1.02,756.42,425.79,10.13785714,1,0.097,2,Evening,Distributor
+59,2023-02-04,2023,11,Q1,Saturday,White Chocolate,Bars,Factory C,North,Illinois,USA,Customer_432,Lucas Miller,Consumer,43,5.62,7.51,322.93,1.54,1.79,241.66,-84.6,-1.96744186,1,0.043,4,Night,Retail
+60,2023-07-25,2023,3,Q3,Tuesday,Truffle,Specialties,Factory C,East,New York,USA,Customer_234,William Davis,Consumer,19,17.25,3.1,58.9,3.93,2.17,327.75,262.75,13.82894737,1,0.046,4,Morning,Online
+61,2023-03-22,2023,4,Q1,Wednesday,Chocolate Bar,Bars,Factory A,North,Illinois,USA,Customer_101,Ethan Williams,Consumer,30,17.39,7.53,225.9,0.21,0.61,521.7,294.98,9.832666667,1,0.099,8,Evening,Distributor
+62,2023-02-19,2023,10,Q1,Sunday,Milk Chocolate,Bars,Factory A,East,New York,USA,Customer_479,Harper Davis,Corporate,39,6.29,3.11,121.29,4.93,1.86,245.31,117.23,3.005897436,0,0.003,8,Night,Retail
+63,2023-12-26,2023,4,Q4,Tuesday,Chocolate Bar,Bars,Factory C,South,Texas,USA,Customer_448,Victoria Williams,Small Business,36,17.05,3.89,140.04,0.44,1.19,613.8,472.13,13.11472222,0,0.066,6,Morning,Retail
+64,2023-01-02,2023,3,Q1,Monday,White Chocolate,Bars,Factory C,North,Illinois,USA,Customer_226,Alice Williams,Consumer,45,5.11,1.23,55.35,0.64,1.73,229.95,172.23,3.827333333,0,0.033,6,Night,Distributor
+65,2023-02-23,2023,10,Q1,Thursday,Truffle,Specialties,Factory A,North,Illinois,USA,Customer_462,Rachel Brown,Corporate,25,8.66,6.51,162.75,2.66,0.63,216.5,50.46,2.0184,1,0.025,6,Morning,Retail
+66,2023-04-16,2023,11,Q2,Sunday,Chocolate Bar,Bars,Factory C,West,California,USA,Customer_130,Ethan Williams,Corporate,1,13.33,3.68,3.68,4.64,0.59,13.33,4.42,4.42,0,0.073,7,Night,Online
+67,2023-09-17,2023,3,Q3,Sunday,Dark Chocolate,Bars,Factory C,North,Illinois,USA,Customer_37,Alice Jones,Consumer,39,14.36,1.82,70.98,2.98,0.96,560.04,485.12,12.43897436,1,0.014,5,Night,Distributor
+68,2023-11-06,2023,9,Q4,Monday,Chocolate Bar,Bars,Factory A,East,New York,USA,Customer_64,Zack Miller,Consumer,27,5.25,9.26,250.02,4.67,2.41,141.75,-115.35,-4.272222222,0,0.091,6,Morning,Distributor
+69,2023-07-10,2023,3,Q3,Monday,Truffle,Specialties,Factory A,North,Illinois,USA,Customer_360,Harper Garcia,Small Business,17,11.37,4.14,70.38,1.25,0.57,193.29,121.09,7.122941176,1,0.071,7,Night,Retail
+70,2023-08-06,2023,8,Q3,Sunday,Truffle,Specialties,Factory A,East,New York,USA,Customer_113,Nina Miller,Corporate,14,13.69,6.62,92.68,4.24,0.89,191.66,93.85,6.703571429,1,0.07,9,Morning,Retail
+71,2023-02-13,2023,6,Q1,Monday,Dark Chocolate,Bars,Factory C,North,Illinois,USA,Customer_103,Liam Rodriguez,Small Business,21,6.15,1.92,40.32,1.55,1.07,129.15,86.21,4.105238095,1,0.032,3,Morning,Online
+72,2023-06-11,2023,1,Q2,Sunday,Truffle,Specialties,Factory C,East,New York,USA,Customer_79,Oscar Martinez,Small Business,13,3.98,8.89,115.57,2.61,1.26,51.74,-67.7,-5.207692308,1,0.079,3,Morning,Online
+73,2023-07-21,2023,5,Q3,Friday,Milk Chocolate,Bars,Factory C,South,Texas,USA,Customer_453,Bob Garcia,Small Business,9,9.68,6.97,62.73,0.17,2.74,87.12,21.48,2.386666667,0,0.048,6,Night,Distributor
+74,2023-09-27,2023,8,Q3,Wednesday,White Chocolate,Bars,Factory B,West,California,USA,Customer_372,Mia Williams,Corporate,49,2.93,9.87,483.63,4.45,1.4,143.57,-345.91,-7.059387755,1,0.074,3,Evening,Distributor
+75,2023-12-17,2023,7,Q4,Sunday,Truffle,Specialties,Factory C,North,Illinois,USA,Customer_496,Ava Miller,Small Business,9,17.84,8.36,75.24,3.17,2.45,160.56,79.7,8.855555556,1,0.098,9,Morning,Retail
+76,2023-10-31,2023,3,Q4,Tuesday,White Chocolate,Bars,Factory B,East,New York,USA,Customer_165,Daniel Brown,Corporate,19,15.62,5.31,100.89,1.9,1.25,296.78,192.74,10.14421053,1,0.083,7,Night,Distributor
+77,2023-09-28,2023,5,Q3,Thursday,Dark Chocolate,Bars,Factory C,East,New York,USA,Customer_43,Ava Brown,Corporate,28,7.44,9.7,271.6,4.53,0.66,208.32,-68.47,-2.445357143,1,0.035,1,Night,Distributor
+78,2023-08-03,2023,11,Q3,Thursday,Truffle,Specialties,Factory C,East,New York,USA,Customer_353,Olivia Jones,Corporate,10,17.31,7.03,70.3,2.61,2.09,173.1,98.1,9.81,1,0.091,6,Night,Retail
+79,2023-09-09,2023,1,Q3,Saturday,White Chocolate,Bars,Factory A,South,Texas,USA,Customer_118,William Miller,Small Business,15,9.39,9.2,138,1.02,2.9,140.85,-1.07,-0.07133333333,0,0.017,1,Night,Distributor
+80,2023-07-09,2023,2,Q3,Sunday,Dark Chocolate,Bars,Factory B,East,New York,USA,Customer_375,Jackson Brown,Corporate,41,3.75,4.62,189.42,3.35,1.32,153.75,-40.34,-0.983902439,0,0.032,6,Night,Online
+81,2023-10-23,2023,5,Q4,Monday,Chocolate Bar,Bars,Factory B,North,Illinois,USA,Customer_349,Amelia Jones,Small Business,33,3.79,1.44,47.52,4.64,0.97,125.07,71.94,2.18,0,0.013,1,Evening,Online
+82,2023-08-01,2023,9,Q3,Tuesday,Truffle,Specialties,Factory B,West,California,USA,Customer_253,Michael Miller,Consumer,10,7.68,1.19,11.9,1.42,2.98,76.8,60.5,6.05,1,0.026,9,Night,Online
+83,2023-07-27,2023,7,Q3,Thursday,Chocolate Bar,Bars,Factory C,North,Illinois,USA,Customer_439,Ian Martinez,Corporate,32,2.55,5.16,165.12,3.58,1.81,81.6,-88.91,-2.7784375,1,0.033,2,Morning,Distributor
+84,2023-08-25,2023,7,Q3,Friday,Milk Chocolate,Bars,Factory A,West,California,USA,Customer_225,Victoria Johnson,Small Business,45,2.62,5.94,267.3,1.26,1.23,117.9,-151.89,-3.375333333,0,0.061,8,Morning,Retail
+85,2023-12-04,2023,4,Q4,Monday,Truffle,Specialties,Factory A,East,New York,USA,Customer_155,Mia Rodriguez,Small Business,47,4.14,9.52,447.44,4.2,0.97,194.58,-258.03,-5.49,0,0.077,6,Night,Retail
+86,2023-02-22,2023,6,Q1,Wednesday,White Chocolate,Bars,Factory B,North,Illinois,USA,Customer_427,Fiona Brown,Small Business,38,13.51,5.92,224.96,0.3,2.96,513.38,285.16,7.504210526,0,0.03,8,Morning,Distributor
+87,2023-10-07,2023,8,Q4,Saturday,Dark Chocolate,Bars,Factory A,South,Texas,USA,Customer_497,Olivia Martinez,Small Business,35,11.37,9.46,331.1,2.91,1.71,397.95,62.23,1.778,0,0.047,3,Night,Distributor
+88,2023-08-05,2023,6,Q3,Saturday,White Chocolate,Bars,Factory B,West,California,USA,Customer_472,Jack Williams,Consumer,24,4.14,1.6,38.4,3.87,0.65,99.36,56.44,2.351666667,0,0.098,6,Night,Retail
+89,2023-09-09,2023,10,Q3,Saturday,Truffle,Specialties,Factory B,South,Texas,USA,Customer_422,Emma Rodriguez,Consumer,42,18.84,8.57,359.94,2.47,2.53,791.28,426.34,10.15095238,1,0.016,6,Night,Online
+90,2023-07-07,2023,12,Q3,Friday,Milk Chocolate,Bars,Factory A,South,Texas,USA,Customer_490,Logan Smith,Small Business,13,7.11,7.75,100.75,2.59,2.81,92.43,-13.72,-1.055384615,1,0.054,3,Night,Retail
+91,2023-02-10,2023,6,Q1,Friday,Dark Chocolate,Bars,Factory C,North,Illinois,USA,Customer_394,Alice Rodriguez,Small Business,24,5.44,4.04,96.96,3.05,1.53,130.56,29.02,1.209166667,0,0.047,5,Morning,Retail
+92,2023-06-06,2023,9,Q2,Tuesday,Truffle,Specialties,Factory A,West,California,USA,Customer_267,Liam Rodriguez,Corporate,9,14.43,1.22,10.98,1.25,0.94,129.87,116.7,12.96666667,1,0.089,5,Morning,Online
+93,2023-01-15,2023,5,Q1,Sunday,Milk Chocolate,Bars,Factory B,North,Illinois,USA,Customer_99,Michael Rodriguez,Small Business,2,17.6,2.88,5.76,2.59,1.19,35.2,25.66,12.83,0,0.023,8,Morning,Retail
+94,2023-10-28,2023,7,Q4,Saturday,White Chocolate,Bars,Factory A,West,California,USA,Customer_287,Ian Miller,Corporate,22,13.85,6.2,136.4,4.01,2.95,304.7,161.34,7.333636364,1,0.056,1,Evening,Online
+95,2023-03-06,2023,1,Q1,Monday,Dark Chocolate,Bars,Factory C,East,New York,USA,Customer_406,Charlie Miller,Consumer,20,10.62,8.75,175,1.46,1.3,212.4,34.64,1.732,1,0.075,9,Evening,Retail
+96,2023-12-11,2023,10,Q4,Monday,Chocolate Bar,Bars,Factory A,South,Texas,USA,Customer_260,Fiona Davis,Consumer,48,3.41,4.55,218.4,4.1,0.97,163.68,-59.79,-1.245625,0,0.005,6,Morning,Online
+97,2023-11-23,2023,7,Q4,Thursday,Chocolate Bar,Bars,Factory A,South,Texas,USA,Customer_406,Charlie Miller,Consumer,4,16.02,2.96,11.84,3.33,2.43,64.08,46.48,11.62,0,0.078,3,Evening,Online
+98,2023-01-09,2023,1,Q1,Monday,White Chocolate,Bars,Factory B,West,California,USA,Customer_409,Liam Rodriguez,Consumer,44,13.12,3.11,136.84,2.49,1.03,577.28,436.92,9.93,0,0.016,6,Night,Retail
+99,2023-12-10,2023,9,Q4,Sunday,White Chocolate,Bars,Factory C,West,California,USA,Customer_348,Ethan Smith,Consumer,39,19.97,4.2,163.8,4.27,2.17,778.83,608.59,15.60487179,0,0.064,9,Morning,Retail
